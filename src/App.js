@@ -25,7 +25,7 @@ export default function App() {
           <Row>
             <Col md={4}>
               <Card className="mb-4">
-                <Card.Img variant="top" src="https://placehold.co/300x150?text=Image+1" />
+                <Card.Img variant="top" src="https://s.alicdn.com/@sc04/kf/H94ac5c779177411789d8b7c053e29484L/Z6-SY2000D-Electric-Motorcycle-72V-Battery-70km-h-Small-Modified-Sports-Bike-High-Power-Men-s-Monkey-Made-in-China.png" />
                 <Card.Body>
                   <Card.Title>Card One</Card.Title>
                   <Card.Text>
@@ -38,7 +38,7 @@ export default function App() {
             </Col>
             <Col md={4}>
               <Card className="mb-4">
-                <Card.Img variant="top" src="https://placehold.co/300x150?text=Image+2" />
+                <Card.Img variant="top" src="https://m.media-amazon.com/images/I/61RAa7BM8vL._AC_UF1000,1000_QL80_.jpg" />
                 <Card.Body>
                   <Card.Title>Card Two</Card.Title>
                   <Card.Text>Some quick example text for card two.</Card.Text>
@@ -48,7 +48,7 @@ export default function App() {
             </Col>
             <Col md={4}>
               <Card className="mb-4">
-                <Card.Img variant="top" src="https://placehold.co/300x150?text=Image+3" />
+                <Card.Img variant="top" src="https://s.alicdn.com/@sc04/kf/H3f803d28b1de436fa9449171a1e54b40X/M3-Electric-Motorcycle-Sport-Bike-with-2000W-Hub-Motor.jpg" />
                 <Card.Body>
                   <Card.Title>Card Three</Card.Title>
                   <Card.Text>Some quick example text for card three.</Card.Text>
